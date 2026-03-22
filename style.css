@@ -1,0 +1,33 @@
+body {
+  font-family:Arial, sans-serif;
+  background-color: #222;
+  color : white;
+  padding: 20px;
+}
+.gallery-container {
+  
+  gap:15px;
+  background-color: #444;
+  padding: 10px;
+  border-radius: 10px;
+}
+.photo-item {
+  background-color:white;
+  padding: 10px;
+  font-size: 10px;
+  text-align: center;
+  border-radius: 5px;
+  height: 400px; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.content-block {
+    list-style: none;
+    margin-top: 30px;
+    padding: 15px;
+    border-radius: 8px;
+    justify-content: space-around;
+    display: flex;
+    background-color:#444;
+}
